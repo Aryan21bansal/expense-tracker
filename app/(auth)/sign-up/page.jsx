@@ -122,7 +122,7 @@ export default function Page() {
                                     WebkitTextFillColor: '#ffffff', // Ensure text visibility
                                     caretColor: '#ffffff', // Visible cursor
                                     fontSize: '0.9rem',
-                                    fontFamily: 'var(--font-outfit), Poppins, sans-serif',
+                                    fontFamily: 'Inter, Segoe UI, Arial, sans-serif',
                                     transition: 'border-color 0.3s ease',
                                     '&::placeholder': { color: '#cccccc', opacity: 1 }, // Visible placeholders
                                     '&[type="password"]': {
